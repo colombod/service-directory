@@ -177,8 +177,8 @@ construction*, because a translucent chip's contrast becomes a function of
 whatever pixels are underneath it.
 
 ### Layout
-Fixed 44px header. 200px session rail (muxplex) / 340px catalogue rail
-(Service Directory), both collapsible to 0. Grid of
+Fixed 44px header. 200px session rail (muxplex) / 340px initial catalogue rail
+(Service Directory), resizable 220..480 and collapsible to 0. Grid of
 `minmax(360px, 1fr)` tiles at 300px tall. Stacking follows a measured z-index
 ladder (1 / 10 / 50 / 100 / 200 / 299 / 300 / 310 / 500) — never a fresh
 integer. 48×48 CSS px is the touch-target floor and is not negotiable.

@@ -9,7 +9,7 @@ markup and inline JS already shipped.
 
 The page is a two-pane workspace:
 
-- **Left (sidebar)**: the catalogue, grouped into one
+- **Left (sidebar / catalogue rail)**: the catalogue, grouped into one
   `<section class="node-group" data-origin="...">` per origin node. Each
   section has its own `<table class="svc-table">` listing that node's
   services (columns: Service, Description, Status, Address, Info). A node
@@ -18,8 +18,13 @@ The page is a two-pane workspace:
 - **Right (viewer)**: empty/catalogue-summary by default; shows a selected
   service's detail view, then (on "Open here") the embedded content.
 
-A collapse button (`#sidebar-collapse-btn`) toggles the sidebar's
-`data-collapsed` attribute for a wider viewer pane.
+On desktop, the catalogue rail starts at 340px and can be resized within the
+page session to 220..480 via the divider (`#sidebar-resize-handle`) or by
+focusing that divider and using `ArrowLeft` / `ArrowRight` in 10px steps.
+Collapsing the rail (`#sidebar-collapse-btn`) preserves the current desktop
+width and reopening restores it. On stacked mobile layouts (`<=720px`) — and
+whenever the rail is collapsed — the resize handle is hidden and the catalogue
+returns to the unchanged full-width mobile layout.
 
 ## 2. Filtering
 
